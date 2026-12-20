@@ -1,195 +1,65 @@
-<!-- =========================================================
-     KANALPREET KAUR | GITHUB PROFILE README
-     Repository: https://github.com/Kanalpreet/Kanalpreet
-     Requires these three SVG files in the same folder as this README:
-       header.svg · terminal.svg · footer.svg
-     ========================================================= -->
+# Kanalpreet Kaur
 
-<div align="center">
+**AI Engineer · LLM Systems, Agentic AI & Voice AI**
 
-<img src="header.svg" width="100%" alt="Kanalpreet Kaur - AI Engineer focused on RAG and agentic systems"/>
+I build Python backends for AI applications. One question guides my work across projects — **what should the model decide, and what should the code verify?** In a voice agent, I check answers against the original transcript. In EcoHealth, Python calculates the score and the model explains it.
 
-<br/><br/>
+Final-year B.Tech CSE (AI & ML) student at I.K. Gujral Punjab Technical University · Class of 2027
 
----
+**Open to AI engineering internships and entry-level roles** · [LinkedIn](https://www.linkedin.com/in/kanalpreet-kaur-479079327) · [kanalpreetk@gmail.com](mailto:kanalpreetk@gmail.com)
 
-## 👋 About Me
+## Selected projects
 
-I'm a final-year **B.Tech CSE (AI & ML)** student and a **Backend AI Engineering Intern at FlyRank AI**. I'm interested in building practical AI systems that combine LLMs, agentic workflows, and backend engineering to solve real-world problems, with a focus on reliability, evaluation, and responsible automation.
+### [EcoHealth](https://github.com/Kanalpreet/ecohealth) · Multi-agent systems
 
-| | |
-|---|---|
-| 🎓 **Education** | B.Tech CSE (AI & ML), IK Gujral Punjab Technical University · **CGPA: 8.75/10** · Class of 2027 |
-| 💼 **Current Role** | Backend AI Engineering Intern @ FlyRank AI |
-| 🔬 **Previous Role** | Data Science Intern @ CBA Infotech |
-| 🎯 **Interests** | Applied AI, Agentic Systems, RAG, Generative AI, and Backend Engineering |
+Two people in the same household can have different risk estimates for the same weather. EcoHealth shows which environmental factors drive each estimate and helps families compare time windows for daily routines and travel.
 
----
+- **My role** — I built the backend and AI workflows. A LangGraph supervisor routes tasks to four specialists across environment, activity, research and travel.
+- **Reliability** — The guidance pipeline retrieves evidence from 53 locally authored knowledge cards. If a draft still fails review after two revisions, the system can fall back to template guidance. The scoring model has not been clinically validated.
 
-## 🔭 Currently
+`Python` `FastAPI` `LangGraph` `ChromaDB` `BM25` `PostgreSQL`
 
-- 🧾 **Building:** An AI Procurement Agent using LangGraph, FastAPI, and PostgreSQL.
-- 🤖 **Exploring:** Agentic AI workflows, LLM-powered applications, and backend AI systems.
-- 📐 **Learning:** RAG evaluation, agent orchestration, and AI guardrails.
+### [RegMind AI](https://github.com/Kanalpreet/regmind-ai) · Hybrid RAG
 
----
+Reviewers can ask regulatory questions, inspect cited passages and compare an internal policy clause with the underlying requirements.
 
-## 💼 Experience
+- **Retrieval** — I combined BM25 keyword search and Pinecone vector search using Reciprocal Rank Fusion for Q&A. A separate vector search retrieves provisions for clause comparison.
+- **Verification** — I added checks for source IDs and quoted text. The comparison distinguishes a stricter policy from a conflict and can return *Unclear* when evidence is insufficient.
 
-<table>
-  <tr>
-    <td width="30%" valign="top">
-      <strong>Backend AI Engineering Intern</strong><br/>
-      FlyRank AI<br/>
-      <sub>Jul 2026 – Present</sub>
-    </td>
-    <td valign="top">
-      Building FastAPI backend APIs and contributing to RAG pipelines for AI-powered document retrieval systems.
-    </td>
-  </tr>
-  <tr>
-    <td width="30%" valign="top">
-      <strong>Data Science Intern</strong><br/>
-      CBA Infotech<br/>
-      <sub>Add your internship dates</sub>
-    </td>
-    <td valign="top">
-      Worked on data preprocessing, machine learning model development, and data analysis to build predictive solutions.
-    </td>
-  </tr>
-</table>
+`FastAPI` `Pinecone` `FastEmbed` `BM25` `Groq` `React`
 
----
+### [BimaCheck AI](https://github.com/vanshbhutani1405/BimaCheck-AI) · Real-time voice AI
 
-## 🚀 Featured Projects
+A Hindi and Hinglish voice agent asks customers to explain an insurance policy in their own words and checks seven policy details.
 
-### 🏦 RegMind AI — Regulatory Compliance Intelligence
+- **My role** — I co-built the voice workflow and defined the Green, Amber and Red verdict rules.
+- **Conversation handling** — A customer may give the premium and payment term across separate speech segments. The agent waits briefly for a continuation before evaluating the answer. Gemini proposes actions and Python checks the transcript against policy data.
 
-> An AI-powered regulatory compliance system designed to identify potential conflicts between RBI regulations and internal organizational policies.
+`LiveKit` `Gnani Prisma` `Gnani Timbre` `Gemini` `Python` `TypeScript`
 
-- **Stack:** React · FastAPI · Qdrant · Hybrid RAG
-- **Retrieval:** BM25 and dense vector search combined using Reciprocal Rank Fusion (RRF).
-- **Risk Analysis:** XGBoost-based compliance-risk classification.
-- **Evaluation:** Testing retrieval and generation quality to identify fabricated clause references and improve retrieval reliability.
-- 🔗 **Repository / Demo:** Add your project links when available.
+## Experience & training
 
-### 📊 Student Performance Prediction System
+| Role | Work |
+| --- | --- |
+| **AI Backend Engineering Intern** · FlyRank AI · 2026 | Built APIs for scheduling and publishing campaigns. Implemented idempotent retries and recovery for failed or stalled publishing jobs. |
+| **Python & Data Science Trainee** · CBA Infotech · Jun–Jul 2025 | Cleaned, transformed and explored datasets using Python, NumPy and pandas. |
 
-A machine learning project that predicts student performance using a structured data pipeline, model tuning, and a web-based prediction interface.
+## Technical skills
 
-- **Approach:** Data preprocessing, model training, and hyperparameter tuning using GridSearchCV and cross-validation.
-- **Model:** CatBoost.
-- **Deployment:** Flask REST API deployed on Render.
-- **Repository:** [View on GitHub](https://github.com/Kanalpreet/mlproject)
-
-### 🧾 AI Procurement Agent *(In Progress)*
-
-> An agentic procurement workflow that finds suppliers, requests quotations, compares offers, and seeks human approval before purchase commitments.
-
-- **Stack:** Python · FastAPI · LangGraph · PostgreSQL
-- Flags missing or conflicting supplier information instead of guessing.
-- Performs cost comparisons using deterministic code.
-- Supports persistent workflows and recovery after restarts.
-- Requires human approval before purchase commitments.
-- Includes repeatable evaluation scenarios for testing failure cases.
-- 🔗 **Repository:** Add the link when the project is public.
-
-### 🌾 FarmCulture — AI-Powered Crop Recommendation
-
-A crop recommendation project using machine learning and generative AI to support cultivation decisions based on information such as soil type, rainfall, temperature, and location.
-
-- **Stack:** Python · Random Forest · Gemini API · FastAPI · React · Bootstrap
-- **Recognition:** Presented at NIT Hamirpur.
-- **Repository:** [View FarmCulture](https://github.com/vanshbhutani1405/FarmCulture)
+| Area | Tools and methods |
+| --- | --- |
+| LLM applications | LangGraph, LangChain, tool calling, structured outputs, retrieval-augmented generation (RAG) |
+| Search & evaluation | Embeddings, hybrid search, rank fusion, citation validation, retrieval evaluation |
+| Voice AI | LiveKit, speech recognition and synthesis, multilingual number parsing, turn handling |
+| Backend & data | Python, SQL, FastAPI, PostgreSQL, Supabase, SQLAlchemy, Alembic, Pydantic |
+| Machine learning | scikit-learn, CatBoost, Random Forest, cross-validation, hyperparameter tuning |
+| Testing & delivery | pytest, Hypothesis, Git, GitHub, Render |
 
 <details>
-<summary><strong>📂 More Machine Learning Projects</strong></summary>
+<summary><strong>More machine learning projects</strong></summary>
 
-<br/>
-
-| Project | Description | Technologies |
-|---|---|---|
-| [Book Recommendation System](https://github.com/Kanalpreet/recommendationSystem) | Recommends books using collaborative filtering and cosine similarity. | Python · scikit-learn |
+- [Student Performance Prediction](https://github.com/Kanalpreet/mlproject) — Trained and tuned a CatBoost regression model with cross-validation and served predictions through Flask.
+- [FarmCulture](https://github.com/vanshbhutani1405/FarmCulture) — Crop recommendations using soil and weather inputs, Random Forest and Gemini. Presented at NIT Hamirpur.
+- [Book Recommendation System](https://github.com/Kanalpreet/recommendationSystem) — Collaborative filtering with cosine similarity.
 
 </details>
-
----
-
-**Engineering principles**
-
-1. **Ground outputs in data:** Flag missing information instead of inventing details.
-2. **Evaluate early:** Treat failure cases as test cases.
-3. **Keep humans involved:** Require approval for consequential or irreversible actions.
-4. **Use deterministic code:** Handle calculations and validation in code wherever possible.
-5. **Make systems traceable:** Maintain logs and document limitations.
-
----
-
-## ⚙️ Tech Stack
-
-**AI / LLM / Retrieval**
-
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1D4ED8?style=flat-square)
-![RAG](https://img.shields.io/badge/RAG%20%2F%20CRAG-7C3AED?style=flat-square)
-![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logo=qdrant&logoColor=white)
-![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=flat-square&logo=pinecone&logoColor=white)
-![Gemini API](https://img.shields.io/badge/Gemini_API-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
-
-**Backend & Data**
-
-![Python](https://skillicons.dev/icons?i=python,fastapi,flask,postgres,docker,aws,git&theme=dark)
-
-**Frontend**
-
-![React](https://skillicons.dev/icons?i=react,vite,bootstrap,html,css&theme=dark)
-
-**Machine Learning**
-
-![ML](https://skillicons.dev/icons?i=tensorflow,sklearn,pandas,numpy&theme=dark)
-
-**Languages:** Python · C++ · SQL · C · JavaScript
-
----
-
-## 📜 Certifications
-
-![LangChain Academy](https://img.shields.io/badge/LangChain_Academy-Intro_to_LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangChain_Academy-Intro_to_LangGraph-1D4ED8?style=for-the-badge)
-![AWS](https://img.shields.io/badge/AWS-Prompt_Engineering-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Anthropic](https://img.shields.io/badge/Anthropic-AI_Fluency-CC785C?style=for-the-badge)
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Kanalpreet&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kanalpreet&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Most used programming languages"/>
-
-</div>
-
----
-
-## 🤝 Let's Connect
-
-🎯 **Looking for:** An AI Engineer role where I can own what I build and learn something new every week.
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/kanalpreet-kaur-479079327">
-  <img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="mailto:kanalpreetk@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Say_Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-<a href="https://kanalpreet-ai-forge.lovable.app/">
-  <img src="https://img.shields.io/badge/Portfolio-Explore_My_Work-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
-</a>
-
-<br/><br/>
-
-<img src="footer.svg" width="100%" alt="Building intelligent systems that are evaluated, reliable, and useful."/>
-
-</div>
