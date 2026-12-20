@@ -16,20 +16,12 @@
 I build AI systems that connect language models with data, tools and real-world workflows. My work spans **Retrieval-Augmented Generation**, **Multi-Agent Systems** and **Conversational AI**. I enjoy taking ideas from experimentation to working products, with a focus on reliability and evaluation.
 
 - 🎓 Final-year **B.Tech CSE (AI & ML)** student at I.K. Gujral Punjab Technical University · Class of 2027
-- 🚀 Currently building **[EcoHealth](https://github.com/Kanalpreet/ecohealth)**, a multi-agent platform for personalized climate-health intelligence
-- 🎙️ Experience in **Voice AI** development at Triniva and **AI backend engineering** at FlyRank AI
+-  ⚙️ Hands-on experience in **AI backend engineering** at FlyRank AI, building RESTful APIs, backend services and automated workflows.
 - 🔬 Exploring **LLM evaluation**, retrieval optimization, agent orchestration and AI guardrails
 
 ## 💼 Experience
 
 <table width="100%">
-<tr>
-<td>
-🎙️ <strong>Voice AI Developer</strong> · Triniva Pvt. Ltd. &nbsp;<code>Oct&nbsp;2026&nbsp;–&nbsp;Dec&nbsp;2026</code>
-<br/>
-Developed <strong>real-time conversational AI</strong> workflows for automated driver intake using <strong>LiveKit</strong> and <strong>Gemini Live</strong>. Integrated Hindi voice interactions with structured form filling, confirmation handling and backend services.
-</td>
-</tr>
 <tr>
 <td>
 ⚙️ <strong>AI Backend Engineering Intern</strong> · FlyRank AI &nbsp;<code>2026</code>
