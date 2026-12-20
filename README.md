@@ -1,88 +1,213 @@
-<img src="./header.svg" width="100%" alt="Kanalpreet Kaur — AI Engineer · LLM Systems · Agentic AI · Voice AI">
 <p align="center">
-  <a href="https://www.linkedin.com/in/kanalpreet-kaur-479079327"><img height="22" src="https://img.shields.io/badge/LinkedIn-17569A?style=flat-square" alt="LinkedIn"></a>
-  &nbsp;
-  <a href="mailto:kanalpreetk@gmail.com"><img height="22" src="https://img.shields.io/badge/Email-11665E?style=flat-square" alt="Email Kanalpreet"></a>
+  <img src="./header.svg" width="100%" alt="Kanalpreet Kaur | AI Engineer specializing in LLM Systems, Agentic AI and Voice AI"/>
 </p>
-<p align="center"><sub>🟢 Open to AI Engineering internships and entry-level roles</sub></p>
-About Me
-I build AI systems that connect language models with data, tools and real-world workflows. My work spans retrieval-augmented generation, multi-agent systems and conversational AI, with a particular interest in reliability and evaluation.
-🎓 B.Tech CSE (AI & ML) at I.K. Gujral Punjab Technical University · Class of 2027.
-I’ve built voice workflows at Triniva and backend APIs at FlyRank AI.
-I’m developing EcoHealth to help families plan daily routines and travel around changing environmental conditions.
-I’m exploring LLM evaluation and agent orchestration, especially when evidence is incomplete.
-Experience & Training
-<table>
-<tr><td>
-<strong>Voice AI Developer</strong> · Triniva Pvt. Ltd. · <code>Oct–Dec 2026</code><br>
-Built and tested <strong>LiveKit</strong> workflows for Hindi driver intake using Gemini Live and Sarvam AI. Connected streaming transcription, turn handling and spoken confirmations to form updates over RPC.
-</td></tr>
-<tr><td>
-<strong>AI Backend Engineering Intern</strong> · FlyRank AI · <code>2026</code><br>
-Built campaign scheduling APIs with <strong>FastAPI and PostgreSQL</strong>. Added idempotent retries so interrupted publishing jobs could resume without duplicating posts.
-</td></tr>
-<tr><td>
-<strong>Python &amp; Data Science Trainee</strong> · CBA Infotech · <code>Jun–Jul 2025</code><br>
-Used <strong>NumPy and pandas</strong> to clean, transform and explore raw datasets.
-</td></tr>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/kanalpreet-kaur-479079327"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image%2Fsvg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPGcgZmlsbD0iI2ZmZiI%2BPHJlY3QgeD0iMi41IiB5PSI4LjYiIHdpZHRoPSI0LjIiIGhlaWdodD0iMTIuNCIgcng9Ii40Ii8%2BPGNpcmNsZSBjeD0iNC42IiBjeT0iNC42IiByPSIyLjQiLz48cGF0aCBkPSJNOS4zIDguNmg0djEuOGMuNi0xLjEgMi0yLjEgNC4xLTIuMSA0LjEgMCA0LjggMi43IDQuOCA2LjJWMjFIMTh2LTUuNWMwLTEuNC0uMS0zLTItM3MtMi40IDEuNS0yLjQgM1YyMUg5LjN6Ii8%2BPC9nPjwvc3ZnPg%3D%3D&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:kanalpreetk@gmail.com"><img src="https://img.shields.io/badge/Email-1E293B?style=for-the-badge&logo=gmail&logoColor=2DD4BF" alt="Email"/></a>
+</p>
+
+<p align="center">
+  <img src="./assets/status-dot.svg" height="12" align="absmiddle" alt=""/>&nbsp;<sub><strong>Open to AI engineering internships and entry-level roles</strong></sub>
+</p>
+
+## 🧠 About Me
+
+I build AI systems that connect language models with data, tools and real-world workflows. My work spans **Retrieval-Augmented Generation**, **Multi-Agent Systems** and **Conversational AI**. I enjoy taking ideas from experimentation to working products, with a focus on reliability and evaluation.
+
+- 🎓 Final-year **B.Tech CSE (AI & ML)** student at I.K. Gujral Punjab Technical University · Class of 2027
+- 🚀 Currently building **[EcoHealth](https://github.com/Kanalpreet/ecohealth)**, a multi-agent platform for personalized climate-health intelligence
+- 🎙️ Experience in **Voice AI** development at Triniva and **AI backend engineering** at FlyRank AI
+- 🔬 Exploring **LLM evaluation**, retrieval optimization, agent orchestration and AI guardrails
+
+## 💼 Experience
+
+<table width="100%">
+<tr>
+<td>
+🎙️ <strong>Voice AI Developer</strong> · Triniva Pvt. Ltd. &nbsp;<code>Oct&nbsp;2026&nbsp;–&nbsp;Dec&nbsp;2026</code>
+<br/>
+Developed <strong>real-time conversational AI</strong> workflows for automated driver intake using <strong>LiveKit</strong> and <strong>Gemini Live</strong>. Integrated Hindi voice interactions with structured form filling, confirmation handling and backend services.
+</td>
+</tr>
+<tr>
+<td>
+⚙️ <strong>AI Backend Engineering Intern</strong> · FlyRank AI &nbsp;<code>2026</code>
+<br/>
+Developed RESTful APIs and backend services using <strong>FastAPI</strong>, <strong>PostgreSQL</strong> and <strong>SQLAlchemy</strong>. Implemented <strong>background workers</strong>, workflow automation and failure recovery for scheduled publishing operations.
+</td>
+</tr>
+<tr>
+<td>
+📊 <strong>Python &amp; Data Science Trainee</strong> · CBA Infotech &nbsp;<code>Jun&nbsp;2025&nbsp;–&nbsp;Jul&nbsp;2025</code>
+<br/>
+Gained hands-on experience working with raw datasets, applying data cleaning, preprocessing and exploratory <strong>data analysis</strong> techniques using <strong>Python</strong>, <strong>NumPy</strong> and <strong>Pandas</strong>.
+</td>
+</tr>
 </table>
-Featured Projects
-<table>
-<tr><td>
-<strong><a href="https://github.com/Kanalpreet/ecohealth">EcoHealth ↗</a></strong> · Multi-agent AI · Climate health
-<p>I built the backend and AI workflows that help families compare personalized weather and air quality risks, understand what drives each estimate and choose times for routines and travel.</p>
-<code>Python</code> <code>FastAPI</code> <code>LangGraph</code> <code>ChromaDB</code> <code>BM25</code> <code>PostgreSQL</code>
-</td></tr>
+
+## 🚀 Featured Projects
+
+<table width="100%">
+<tr>
+<td>
+<strong>🌍 <a href="https://github.com/Kanalpreet/ecohealth">EcoHealth</a></strong><br/><sub>MULTI-AGENT AI &amp; CLIMATE HEALTH INTELLIGENCE</sub>
+<p>A multi-agent AI platform that transforms live weather and air-quality data into personalized climate-health risk forecasts and guidance for daily routines and travel.</p>
+<p>⚡ <strong>My role:</strong> built the backend and AI architecture — a <strong>LangGraph</strong> supervisor coordinating four specialists, <strong>hybrid RAG</strong> and a deterministic risk-scoring engine. <sub><em>Team project.</em></sub></p>
+<code>Python</code> <code>LangGraph</code> <code>FastAPI</code> <code>Groq</code> <code>ChromaDB</code> <code>BM25</code> <code>PostgreSQL</code>
+<br/><br/>
+<a href="https://github.com/Kanalpreet/ecohealth"><strong>Repository ↗</strong></a>
+</td>
+</tr>
 </table>
-<table>
-<tr><td>
-<strong><a href="https://github.com/Kanalpreet/regmind-ai">RegMind AI ↗</a></strong> · Hybrid RAG · Regulatory intelligence
-<p>I built a compliance copilot that lets reviewers ask regulatory questions, inspect cited passages and compare internal clauses with requirements to distinguish stricter policies from conflicts.</p>
-<code>FastAPI</code> <code>Pinecone</code> <code>FastEmbed</code> <code>BM25</code> <code>Groq</code> <code>React</code>
-</td></tr>
+
+<table width="100%">
+<tr>
+<td>
+<strong>🏦 <a href="https://github.com/Kanalpreet/regmind-ai">RegMind AI</a></strong><br/><sub>HYBRID RAG &amp; REGULATORY INTELLIGENCE</sub>
+<p>A regulatory compliance copilot that enables conversational document search, clause-level policy conflict detection and citation-backed regulatory analysis.</p>
+<p>⚡ <strong>Engineering:</strong> combined <strong>BM25</strong> and <strong>Pinecone</strong> vector search with <strong>Reciprocal Rank Fusion</strong> for regulatory Q&amp;A, plus a separate comparison workflow and programmatic citation validation.</p>
+<code>Python</code> <code>FastAPI</code> <code>Pinecone</code> <code>BM25</code> <code>FastEmbed</code> <code>Groq</code> <code>React</code>
+<br/><br/>
+<a href="https://github.com/Kanalpreet/regmind-ai"><strong>Repository ↗</strong></a> &nbsp;·&nbsp; <a href="https://regmind-ai.vercel.app"><strong>Live demo ↗</strong></a>
+</td>
+</tr>
 </table>
-<table>
-<tr><td>
-<strong><a href="https://github.com/vanshbhutani1405/BimaCheck-AI">BimaCheck AI ↗</a></strong> · Real-time voice AI · Insurance
-<p>I co-built a Hindi and Hinglish voice agent that asks customers to explain their insurance policy in their own words and checks their understanding of seven policy details.</p>
-<code>LiveKit</code> <code>Gnani Prisma</code> <code>Gnani Timbre</code> <code>Gemini</code> <code>Python</code> <code>TypeScript</code>
-</td></tr>
+
+<table width="100%">
+<tr>
+<td>
+<strong>🎙️ <a href="https://github.com/vanshbhutani1405/BimaCheck-AI">BimaCheck AI</a></strong><br/><sub>REAL-TIME CONVERSATIONAL VOICE AI</sub>
+<p>A real-time Hindi and Hinglish voice agent that assesses customer understanding of insurance policies through natural conversations and transcript-backed verification.</p>
+<p>⚡ <strong>My role:</strong> co-developed the voice workflow and verification rules, combining streaming speech processing, <strong>Gemini tool calling</strong> and deterministic checks across seven policy parameters. <sub><em>Team project.</em></sub></p>
+<code>LiveKit</code> <code>Gnani AI</code> <code>Gemini</code> <code>Python</code> <code>React</code> <code>TypeScript</code>
+<br/><br/>
+<a href="https://github.com/vanshbhutani1405/BimaCheck-AI"><strong>Repository ↗</strong></a>
+</td>
+</tr>
 </table>
+
 <details>
-<summary><strong>More machine learning projects</strong></summary>
-Student Performance Prediction — Trained and tuned a CatBoost regression model with cross-validation and served predictions through Flask.
-FarmCulture — Crop recommendations using soil and weather inputs, Random Forest and Gemini. Presented at NIT Hamirpur.
-Book Recommendation System — Collaborative filtering with cosine similarity.
+<summary><strong>📂 Explore More Projects</strong></summary>
+<br/>
+
+| Project | Description | Technologies |
+|:--|:--|:--|
+| [**Student Performance Prediction**](https://github.com/Kanalpreet/mlproject) | End-to-end ML pipeline for student performance prediction using regression, cross-validation and hyperparameter tuning. | Python · CatBoost · Scikit-learn · Flask |
+| [**FarmCulture**](https://github.com/vanshbhutani1405/FarmCulture) | Crop recommendation system combining machine learning and generative AI with soil and environmental data. *Presented at NIT Hamirpur.* | Random Forest · Gemini · FastAPI · React |
+| [**Book Recommendation System**](https://github.com/Kanalpreet/recommendationSystem) | Personalized book recommendation engine using collaborative filtering and cosine similarity. | Python · Pandas · Scikit-learn |
+
 </details>
-Behind the Engineering
+
+## ⚙️ Tech Stack
+
+<table width="100%">
+<tr>
+<td width="24%"><strong>Languages</strong></td>
+<td>
+<img src="https://skillicons.dev/icons?i=py,cpp,js" height="40" alt="Python, C++, JavaScript"/>
+&nbsp;<code>SQL</code>
+</td>
+</tr>
+<tr>
+<td><strong>AI &amp; Machine Learning</strong></td>
+<td>
+<code>Machine Learning</code> <code>NLP</code> <code>Generative AI</code> <code>LLMs</code> <code>Agentic AI</code> <code>Multi-Agent Systems</code> <code>RAG</code> <code>Prompt Engineering</code> <code>Context Engineering</code> <code>LLM Evaluation</code> <code>AI Guardrails</code>
+</td>
+</tr>
+<tr>
+<td><strong>AI Frameworks &amp; Voice AI</strong></td>
+<td>
+<img src="https://img.shields.io/badge/LangChain-1E293B?style=for-the-badge&logo=langchain&logoColor=7FC8FF" alt="LangChain"/>
+<img src="https://img.shields.io/badge/LangGraph-1E293B?style=for-the-badge&logo=langgraph&logoColor=7FC8FF" alt="LangGraph"/>
+<img src="https://img.shields.io/badge/Gemini_API-1E293B?style=for-the-badge&logo=googlegemini&logoColor=A78BFA" alt="Gemini API"/>
+<img src="https://img.shields.io/badge/LiveKit-1E293B?style=for-the-badge&logo=livekit&logoColor=white" alt="LiveKit"/>
+<img src="https://img.shields.io/badge/Hugging_Face_Embeddings-1E293B?style=for-the-badge&logo=huggingface&logoColor=FFD21E" alt="Hugging Face Embeddings"/>
+<br/>
+<code>Groq</code> <code>Gnani AI</code> <code>FastEmbed</code>
+<br/>
+<sub>Speech-to-Text · Text-to-Speech · Tool Calling · Real-Time Streaming</sub>
+</td>
+</tr>
+<tr>
+<td><strong>Backend &amp; Databases</strong></td>
+<td>
+<img src="https://skillicons.dev/icons?i=fastapi,flask,postgres,supabase" height="40" alt="FastAPI, Flask, PostgreSQL, Supabase"/>
+<img src="https://img.shields.io/badge/SQLAlchemy-1E293B?style=for-the-badge&logo=sqlalchemy&logoColor=F87171" alt="SQLAlchemy"/>
+<img src="https://img.shields.io/badge/Pydantic-1E293B?style=for-the-badge&logo=pydantic&logoColor=E92063" alt="Pydantic"/>
+<br/>
+<code>Pinecone</code> <code>ChromaDB</code>
+<br/>
+<sub>BM25 · Semantic Search · Vector Embeddings · Hybrid Retrieval · Reciprocal Rank Fusion</sub>
+</td>
+</tr>
+<tr>
+<td><strong>Data Science &amp; ML Libraries</strong></td>
+<td>
+<img src="https://skillicons.dev/icons?i=sklearn" height="40" alt="Scikit-learn"/>
+<img src="https://img.shields.io/badge/NumPy-1E293B?style=for-the-badge&logo=numpy&logoColor=4DABCF" alt="NumPy"/>
+<img src="https://img.shields.io/badge/Pandas-1E293B?style=for-the-badge&logo=pandas&logoColor=E70488" alt="Pandas"/>
+<br/>
+<code>CatBoost</code> <code>XGBoost</code> <code>Matplotlib</code>
+</td>
+</tr>
+<tr>
+<td><strong>Developer Tools &amp; Testing</strong></td>
+<td>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,react,vite" height="40" alt="Git, GitHub, VS Code, React, Vite"/>
+<img src="https://img.shields.io/badge/Render-1E293B?style=for-the-badge&logo=render&logoColor=white" alt="Render"/>
+<img src="https://img.shields.io/badge/Pytest-1E293B?style=for-the-badge&logo=pytest&logoColor=0A9EDC" alt="Pytest"/>
+<br/>
+<code>Hypothesis</code>
+</td>
+</tr>
+</table>
+
+## 🧩 Behind the Engineering
+
+A few engineering decisions behind the systems I build.
+
 <details>
-<summary><strong>How can an AI agent explain a risk score without changing it?</strong></summary>
-Python calculates the risk score before any model runs. A LangGraph supervisor routes questions to environment, activity, research and travel specialists. The writer draws on 53 knowledge cards. Rule-based and model checks review the guidance, with template fallback after two unsuccessful revisions. The score has not been clinically validated.
-Explore EcoHealth ↗
+<summary><strong>How do you stop an LLM from changing a numerical risk score?</strong></summary>
+<br/>
+
+In **EcoHealth**, the risk engine computes scores using deterministic Python logic. LangGraph agents retrieve context and generate personalized explanations, while verification layers review the guidance. This keeps numerical calculations reproducible and independently testable.
+
+→ [Explore EcoHealth](https://github.com/Kanalpreet/ecohealth)
+
 </details>
+
 <details>
-<summary><strong>How can a user verify that an LLM answer is supported by its sources?</strong></summary>
-For Q&A, Reciprocal Rank Fusion combines BM25 keyword results with Pinecone vector matches. I check source IDs and quoted text against retrieved passages so reviewers can inspect the original wording. A matching quote still needs context. Clause comparison uses separate vector retrieval and can return Unclear when evidence is insufficient.
-Explore RegMind AI ↗
+<summary><strong>Why combine keyword search with vector retrieval?</strong></summary>
+<br/>
+
+In **RegMind AI**, regulatory terminology often requires precise keyword matching, while user questions may express the same requirement differently. I combined BM25 and dense retrieval through Reciprocal Rank Fusion to capture both types of relevance.
+
+→ [Explore RegMind AI](https://github.com/Kanalpreet/regmind-ai)
+
 </details>
+
 <details>
 <summary><strong>How should a voice agent handle an unfinished answer?</strong></summary>
-A customer might say the premium, pause, then give the payment term. The agent briefly waits for a continuation and normalizes Hindi and Hinglish numbers. Gemini proposes an action. Python checks the original transcript against policy data before applying the deterministic Green, Amber and Red rules I defined.
-Explore BimaCheck AI ↗
+<br/>
+
+In **BimaCheck AI**, customers may provide related policy details across multiple speech segments. The workflow allows brief continuations, normalizes spoken numbers and verifies the original transcript before assigning a verdict.
+
+→ [Explore BimaCheck AI](https://github.com/vanshbhutani1405/BimaCheck-AI)
+
 </details>
-Tech Stack
-AI & Machine Learning
-<img height="20" align="middle" alt="NumPy" src="https://img.shields.io/badge/NumPy-304D83?style=flat-square&amp;logo=numpy&amp;logoColor=white"> `pandas` `scikit-learn` `CatBoost` `Random Forest`<br>
-<sub>Cross-validation · Hyperparameter tuning</sub>
-LLMs & Agentic Systems
-<img height="20" align="middle" alt="LangChain" src="https://img.shields.io/badge/LangChain-193C3A?style=flat-square&amp;logo=langchain&amp;logoColor=white"> `LangGraph` `Gemini` `Groq`<br>
-<sub>Tool calling · Structured outputs · Prompt engineering · Multi-agent orchestration · State management</sub>
-Voice AI & Retrieval
-<img height="20" align="middle" alt="LiveKit" src="https://img.shields.io/badge/LiveKit-242944?style=flat-square&amp;logo=livekit&amp;logoColor=white"> `Gemini Live` `Gnani Prisma` `Gnani Timbre` `Sarvam AI` `Pinecone` `ChromaDB` `FastEmbed` `BM25`<br>
-<sub>Speech recognition and synthesis · Turn handling · Multilingual number parsing · Embeddings · Hybrid search · Reciprocal Rank Fusion · Citation validation</sub>
-Backend & Databases
-<img height="20" align="middle" alt="Python" src="https://img.shields.io/badge/Python-316894?style=flat-square&amp;logo=python&amp;logoColor=white"> `FastAPI` `Flask` `SQL` `PostgreSQL` `Supabase` `SQLAlchemy` `Alembic` `Pydantic` `TypeScript` `React`<br>
-<sub>REST APIs · Job recovery</sub>
-Developer Tools
-<img height="20" align="middle" alt="Git" src="https://img.shields.io/badge/Git-BB402A?style=flat-square&amp;logo=git&amp;logoColor=white"> `GitHub` `VS Code` `Render` `pytest` `Hypothesis`<br>
-<sub>Unit testing · Property-based testing · Retrieval evaluation</sub>
+
+## 🤝 Let's Connect
+
+I'm interested in opportunities where I can take ownership of AI products, work on challenging engineering problems and collaborate with teams building practical AI applications.
+
+<p>
+  <a href="https://www.linkedin.com/in/kanalpreet-kaur-479079327"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image%2Fsvg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPGcgZmlsbD0iI2ZmZiI%2BPHJlY3QgeD0iMi41IiB5PSI4LjYiIHdpZHRoPSI0LjIiIGhlaWdodD0iMTIuNCIgcng9Ii40Ii8%2BPGNpcmNsZSBjeD0iNC42IiBjeT0iNC42IiByPSIyLjQiLz48cGF0aCBkPSJNOS4zIDguNmg0djEuOGMuNi0xLjEgMi0yLjEgNC4xLTIuMSA0LjEgMCA0LjggMi43IDQuOCA2LjJWMjFIMTh2LTUuNWMwLTEuNC0uMS0zLTItM3MtMi40IDEuNS0yLjQgM1YyMUg5LjN6Ii8%2BPC9nPjwvc3ZnPg%3D%3D&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:kanalpreetk@gmail.com"><img src="https://img.shields.io/badge/Email-1E293B?style=for-the-badge&logo=gmail&logoColor=2DD4BF" alt="Email"/></a>
+</p>
+
+📫 [kanalpreetk@gmail.com](mailto:kanalpreetk@gmail.com)
+
+<p align="center">
+  <img src="./footer.svg" width="100%" alt=""/>
+</p>
