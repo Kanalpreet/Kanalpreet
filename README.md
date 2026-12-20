@@ -48,7 +48,7 @@ Gained hands-on experience working with raw datasets, applying data cleaning, pr
 <p>⚡ <strong>My role:</strong> built the backend and AI architecture — a <strong>LangGraph</strong> supervisor coordinating four specialists, <strong>hybrid RAG</strong> and a deterministic risk-scoring engine. <sub><em>Team project.</em></sub></p>
 <code>Python</code> <code>LangGraph</code> <code>FastAPI</code> <code>Groq</code> <code>ChromaDB</code> <code>BM25</code> <code>PostgreSQL</code>
 <br/><br/>
-<a href="https://github.com/Kanalpreet/ecohealth"><strong>Repository ↗</strong></a>
+<a href="https://github.com/Kanalpreet/ecohealth"><strong>Repository ↗</strong></a>&nbsp;·&nbsp; <a href="https://ecohealth-brown.vercel.app/"><strong>Live demo ↗</strong></a>
 </td>
 </tr>
 </table>
