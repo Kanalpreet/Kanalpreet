@@ -45,7 +45,7 @@ Gained hands-on experience working with raw datasets, applying data cleaning, pr
 <td>
 <strong>🌍 <a href="https://github.com/Kanalpreet/ecohealth">EcoHealth</a></strong><br/><sub>MULTI-AGENT AI &amp; CLIMATE HEALTH INTELLIGENCE</sub>
 <p>A multi-agent AI platform that transforms live weather and air-quality data into personalized climate-health risk forecasts and guidance for daily routines and travel.</p>
-<p>⚡ <strong>My role:</strong> built the backend and AI architecture — a <strong>LangGraph</strong> supervisor coordinating four specialists, <strong>hybrid RAG</strong> and a deterministic risk-scoring engine. <sub><em>Team project.</em></sub></p>
+<p>⚡ <strong>Engineering:</strong> built the backend and AI architecture — a <strong>LangGraph</strong> supervisor coordinating four specialists, <strong>hybrid RAG</strong> and a deterministic risk-scoring engine. 
 <code>Python</code> <code>LangGraph</code> <code>FastAPI</code> <code>Groq</code> <code>ChromaDB</code> <code>BM25</code> <code>PostgreSQL</code>
 <br/><br/>
 <a href="https://github.com/Kanalpreet/ecohealth"><strong>Repository ↗</strong></a>&nbsp;·&nbsp; <a href="https://ecohealth-brown.vercel.app/"><strong>Live demo ↗</strong></a>
@@ -71,7 +71,7 @@ Gained hands-on experience working with raw datasets, applying data cleaning, pr
 <td>
 <strong>🎙️ <a href="https://github.com/vanshbhutani1405/BimaCheck-AI">BimaCheck AI</a></strong><br/><sub>REAL-TIME CONVERSATIONAL VOICE AI</sub>
 <p>A real-time Hindi and Hinglish voice agent that assesses customer understanding of insurance policies through natural conversations and transcript-backed verification.</p>
-<p>⚡ <strong>My role:</strong> co-developed the voice workflow and verification rules, combining streaming speech processing, <strong>Gemini tool calling</strong> and deterministic checks across seven policy parameters. <sub><em>Team project.</em></sub></p>
+<p>⚡ <strong>My role:</strong> Developed the voice workflow and verification rules, combining streaming speech processing, <strong>Gemini tool calling</strong> and deterministic checks across seven policy parameters. 
 <code>LiveKit</code> <code>Gnani AI</code> <code>Gemini</code> <code>Python</code> <code>React</code> <code>TypeScript</code>
 <br/><br/>
 <a href="https://github.com/vanshbhutani1405/BimaCheck-AI"><strong>Repository ↗</strong></a>
