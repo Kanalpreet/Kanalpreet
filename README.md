@@ -191,7 +191,7 @@ In **BimaCheck AI**, customers may provide related policy details across multipl
 
 ## 🤝 Let's Connect
 
-I'm interested in opportunities where I can take ownership of AI products, work on challenging engineering problems and collaborate with teams building practical AI applications.
+I’m always open to new opportunities, meaningful collaborations and conversations about building the next generation of AI products.
 
 <p>
   <a href="https://www.linkedin.com/in/kanalpreet-kaur-479079327"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image%2Fsvg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPGcgZmlsbD0iI2ZmZiI%2BPHJlY3QgeD0iMi41IiB5PSI4LjYiIHdpZHRoPSI0LjIiIGhlaWdodD0iMTIuNCIgcng9Ii40Ii8%2BPGNpcmNsZSBjeD0iNC42IiBjeT0iNC42IiByPSIyLjQiLz48cGF0aCBkPSJNOS4zIDguNmg0djEuOGMuNi0xLjEgMi0yLjEgNC4xLTIuMSA0LjEgMCA0LjggMi43IDQuOCA2LjJWMjFIMTh2LTUuNWMwLTEuNC0uMS0zLTItM3MtMi40IDEuNS0yLjQgM1YyMUg5LjN6Ii8%2BPC9nPjwvc3ZnPg%3D%3D&logoColor=white" alt="LinkedIn"/></a>
