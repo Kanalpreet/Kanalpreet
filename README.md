@@ -7,11 +7,13 @@
 </p><p align="center">
   <img src="./assets/status-dot.svg" height="12" align="absmiddle" alt=""/>&nbsp;<sub><strong>Open to AI engineering internships and entry-level roles</strong></sub>
 </p>🧠 About Me
+
 I build AI systems that connect language models with data, tools and real-world workflows. My work spans Retrieval-Augmented Generation, Multi-Agent Systems and Conversational AI. I enjoy taking ideas from experimentation to working products, with a focus on reliability and evaluation.
 
 - 🎓 Final-year B.Tech CSE (AI & ML) student at I.K. Gujral Punjab Technical University · Class of 2027
 - ⚙️ Hands-on experience in AI backend engineering at FlyRank AI, building RESTful APIs, backend services and automated workflows.
 - 🔬 Exploring LLM evaluation, retrieval optimization, agent orchestration and AI guardrails
+  
 💼 Experience
 
 <table width="100%">
