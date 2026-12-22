@@ -1,26 +1,17 @@
 <p align="center">
   <img src="./header.svg" width="100%" alt="Kanalpreet Kaur | AI Engineer specializing in LLM Systems, Agentic AI and Voice AI"/>
-</p>
-
-<p align="center">
+</p><p align="center">
   <a href="https://www.linkedin.com/in/kanalpreet-kaur-479079327"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image%2Fsvg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPGcgZmlsbD0iI2ZmZiI%2BPHJlY3QgeD0iMi41IiB5PSI4LjYiIHdpZHRoPSI0LjIiIGhlaWdodD0iMTIuNCIgcng9Ii40Ii8%2BPGNpcmNsZSBjeD0iNC42IiBjeT0iNC42IiByPSIyLjQiLz48cGF0aCBkPSJNOS4zIDguNmg0djEuOGMuNi0xLjEgMi0yLjEgNC4xLTIuMSA0LjEgMCA0LjggMi43IDQuOCA2LjJWMjFIMTh2LTUuNWMwLTEuNC0uMS0zLTItM3MtMi40IDEuNS0yLjQgM1YyMUg5LjN6Ii8%2BPC9nPjwvc3ZnPg%3D%3D&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:kanalpreetk@gmail.com"><img src="https://img.shields.io/badge/Email-1E293B?style=for-the-badge&logo=gmail&logoColor=2DD4BF" alt="Email"/></a>
-</p>
-
-<p align="center">
+  <a href="https://portfolio-blond-five-1168te4x4b.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-1E293B?style=for-the-badge&logo=vercel&logoColor=2DD4BF" alt="Portfolio"/></a>
+</p><p align="center">
   <img src="./assets/status-dot.svg" height="12" align="absmiddle" alt=""/>&nbsp;<sub><strong>Open to AI engineering internships and entry-level roles</strong></sub>
-</p>
-
-## 🧠 About Me
-
-I build AI systems that connect language models with data, tools and real-world workflows. My work spans **Retrieval-Augmented Generation**, **Multi-Agent Systems** and **Conversational AI**. I enjoy taking ideas from experimentation to working products, with a focus on reliability and evaluation.
-
-- 🎓 Final-year **B.Tech CSE (AI & ML)** student at I.K. Gujral Punjab Technical University · Class of 2027
--  ⚙️ Hands-on experience in **AI backend engineering** at FlyRank AI, building RESTful APIs, backend services and automated workflows.
-- 🔬 Exploring **LLM evaluation**, retrieval optimization, agent orchestration and AI guardrails
-
-## 💼 Experience
-
+</p>🧠 About Me
+I build AI systems that connect language models with data, tools and real-world workflows. My work spans Retrieval-Augmented Generation, Multi-Agent Systems and Conversational AI. I enjoy taking ideas from experimentation to working products, with a focus on reliability and evaluation.
+- 🎓 Final-year B.Tech CSE (AI & ML) student at I.K. Gujral Punjab Technical University · Class of 2027
+- ⚙️ Hands-on experience in AI backend engineering at FlyRank AI, building RESTful APIs, backend services and automated workflows.
+- 🔬 Exploring LLM evaluation, retrieval optimization, agent orchestration and AI guardrails
+💼 Experience
 <table width="100%">
 <tr>
 <td>
@@ -36,10 +27,7 @@ Developed RESTful APIs and backend services using <strong>FastAPI</strong>, <str
 Gained hands-on experience working with raw datasets, applying data cleaning, preprocessing and exploratory <strong>data analysis</strong> techniques using <strong>Python</strong>, <strong>NumPy</strong> and <strong>Pandas</strong>.
 </td>
 </tr>
-</table>
-
-## 🚀 Featured Projects
-
+</table>🚀 Featured Projects
 <table width="100%">
 <tr>
 <td>
@@ -51,9 +39,18 @@ Gained hands-on experience working with raw datasets, applying data cleaning, pr
 <a href="https://github.com/Kanalpreet/ecohealth"><strong>Repository ↗</strong></a>&nbsp;·&nbsp; <a href="https://ecohealth-brown.vercel.app/"><strong>Live demo ↗</strong></a>
 </td>
 </tr>
-</table>
-
-<table width="100%">
+</table><table width="100%">
+<tr>
+<td>
+<strong>🎙️ <a href="https://github.com/vanshbhutani1405/BimaCheck-AI">BimaCheck AI</a></strong><br/><sub>REAL-TIME CONVERSATIONAL VOICE AI</sub>
+<p>A real-time Hindi and Hinglish voice agent that assesses customer understanding of insurance policies through natural conversations and transcript-backed verification.</p>
+<p>⚡ <strong>My role:</strong> Developed the voice workflow and verification rules, combining streaming speech processing, <strong>Gemini tool calling</strong> and deterministic checks across seven policy parameters. 
+<code>LiveKit</code> <code>Gnani AI</code> <code>Gemini</code> <code>Python</code> <code>React</code> <code>TypeScript</code>
+<br/><br/>
+<a href="https://github.com/vanshbhutani1405/BimaCheck-AI"><strong>Repository ↗</strong></a> &nbsp;·&nbsp; <a href="https://drive.google.com/file/d/1TAusRqTyDXUOVc6B8ZZrA96CHAvCHkU9/view?usp=drivesdk"><strong>Watch demo ↗</strong></a>
+</td>
+</tr>
+</table><table width="100%">
 <tr>
 <td>
 <strong>🏦 <a href="https://github.com/Kanalpreet/regmind-ai">RegMind AI</a></strong><br/><sub>HYBRID RAG &amp; REGULATORY INTELLIGENCE</sub>
@@ -64,35 +61,13 @@ Gained hands-on experience working with raw datasets, applying data cleaning, pr
 <a href="https://github.com/Kanalpreet/regmind-ai"><strong>Repository ↗</strong></a> &nbsp;·&nbsp; <a href="https://regmind-ai.vercel.app"><strong>Live demo ↗</strong></a>
 </td>
 </tr>
-</table>
-
-<table width="100%">
-<tr>
-<td>
-<strong>🎙️ <a href="https://github.com/vanshbhutani1405/BimaCheck-AI">BimaCheck AI</a></strong><br/><sub>REAL-TIME CONVERSATIONAL VOICE AI</sub>
-<p>A real-time Hindi and Hinglish voice agent that assesses customer understanding of insurance policies through natural conversations and transcript-backed verification.</p>
-<p>⚡ <strong>My role:</strong> Developed the voice workflow and verification rules, combining streaming speech processing, <strong>Gemini tool calling</strong> and deterministic checks across seven policy parameters. 
-<code>LiveKit</code> <code>Gnani AI</code> <code>Gemini</code> <code>Python</code> <code>React</code> <code>TypeScript</code>
-<br/><br/>
-<a href="https://github.com/vanshbhutani1405/BimaCheck-AI"><strong>Repository ↗</strong></a>
-</td>
-</tr>
-</table>
-
-<details>
+</table><details>
 <summary><strong>📂 Explore More Projects</strong></summary>
-<br/>
-
-| Project | Description | Technologies |
-|:--|:--|:--|
-| [**Student Performance Prediction**](https://github.com/Kanalpreet/mlproject) | End-to-end ML pipeline for student performance prediction using regression, cross-validation and hyperparameter tuning. | Python · CatBoost · Scikit-learn · Flask |
-| [**FarmCulture**](https://github.com/vanshbhutani1405/FarmCulture) | Crop recommendation system combining machine learning and generative AI with soil and environmental data. *Presented at NIT Hamirpur.* | Random Forest · Gemini · FastAPI · React |
-| [**Book Recommendation System**](https://github.com/Kanalpreet/recommendationSystem) | Personalized book recommendation engine using collaborative filtering and cosine similarity. | Python · Pandas · Scikit-learn |
-
-</details>
-
-## ⚙️ Tech Stack
-
+<br/>Project	Description	Technologies
+Student Performance Prediction	End-to-end ML pipeline for student performance prediction using regression, cross-validation and hyperparameter tuning.	Python · CatBoost · Scikit-learn · Flask
+FarmCulture	Crop recommendation system combining machine learning and generative AI with soil and environmental data. Presented at NIT Hamirpur.	Random Forest · Gemini · FastAPI · React
+Book Recommendation System	Personalized book recommendation engine using collaborative filtering and cosine similarity.	Python · Pandas · Scikit-learn
+</details>⚙️ Tech Stack
 <table width="100%">
 <tr>
 <td width="24%"><strong>Languages</strong></td>
@@ -153,53 +128,34 @@ Gained hands-on experience working with raw datasets, applying data cleaning, pr
 <code>Hypothesis</code>
 </td>
 </tr>
-</table>
-
-## 🧩 Behind the Engineering
-
+</table>🧩 Behind the Engineering
 A few engineering decisions behind the systems I build.
-
 <details>
 <summary><strong>How do you stop an LLM from changing a numerical risk score?</strong></summary>
 <br/>
+In EcoHealth, the risk engine computes scores using deterministic Python logic. LangGraph agents retrieve context and generate personalized explanations, while verification layers review the guidance. This keeps numerical calculations reproducible and independently testable.
 
-In **EcoHealth**, the risk engine computes scores using deterministic Python logic. LangGraph agents retrieve context and generate personalized explanations, while verification layers review the guidance. This keeps numerical calculations reproducible and independently testable.
-
-→ [Explore EcoHealth](https://github.com/Kanalpreet/ecohealth)
-
-</details>
-
-<details>
-<summary><strong>Why combine keyword search with vector retrieval?</strong></summary>
-<br/>
-
-In **RegMind AI**, regulatory terminology often requires precise keyword matching, while user questions may express the same requirement differently. I combined BM25 and dense retrieval through Reciprocal Rank Fusion to capture both types of relevance.
-
-→ [Explore RegMind AI](https://github.com/Kanalpreet/regmind-ai)
-
-</details>
-
-<details>
+→ Explore EcoHealth
+</details><details>
 <summary><strong>How should a voice agent handle an unfinished answer?</strong></summary>
 <br/>
+In BimaCheck AI, customers may provide related policy details across multiple speech segments. The workflow allows brief continuations, normalizes spoken numbers and verifies the original transcript before assigning a verdict.
 
-In **BimaCheck AI**, customers may provide related policy details across multiple speech segments. The workflow allows brief continuations, normalizes spoken numbers and verifies the original transcript before assigning a verdict.
+→ Explore BimaCheck AI
+</details><details>
+<summary><strong>Why combine keyword search with vector retrieval?</strong></summary>
+<br/>
+In RegMind AI, regulatory terminology often requires precise keyword matching, while user questions may express the same requirement differently. I combined BM25 and dense retrieval through Reciprocal Rank Fusion to capture both types of relevance.
 
-→ [Explore BimaCheck AI](https://github.com/vanshbhutani1405/BimaCheck-AI)
-
-</details>
-
-## 🤝 Let's Connect
-
+→ Explore RegMind AI
+</details>🤝 Let's Connect
 I’m always open to new opportunities, meaningful collaborations and conversations about building the next generation of AI products.
-
 <p>
   <a href="https://www.linkedin.com/in/kanalpreet-kaur-479079327"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image%2Fsvg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPGcgZmlsbD0iI2ZmZiI%2BPHJlY3QgeD0iMi41IiB5PSI4LjYiIHdpZHRoPSI0LjIiIGhlaWdodD0iMTIuNCIgcng9Ii40Ii8%2BPGNpcmNsZSBjeD0iNC42IiBjeT0iNC42IiByPSIyLjQiLz48cGF0aCBkPSJNOS4zIDguNmg0djEuOGMuNi0xLjEgMi0yLjEgNC4xLTIuMSA0LjEgMCA0LjggMi43IDQuOCA2LjJWMjFIMTh2LTUuNWMwLTEuNC0uMS0zLTItM3MtMi40IDEuNS0yLjQgM1YyMUg5LjN6Ii8%2BPC9nPjwvc3ZnPg%3D%3D&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:kanalpreetk@gmail.com"><img src="https://img.shields.io/badge/Email-1E293B?style=for-the-badge&logo=gmail&logoColor=2DD4BF" alt="Email"/></a>
+  <a href="https://portfolio-blond-five-1168te4x4b.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-1E293B?style=for-the-badge&logo=vercel&logoColor=2DD4BF" alt="Portfolio"/></a>
 </p>
-
-📫 [kanalpreetk@gmail.com](mailto:kanalpreetk@gmail.com)
-
+📫 kanalpreetk@gmail.com
 <p align="center">
   <img src="./footer.svg" width="100%" alt=""/>
 </p>
